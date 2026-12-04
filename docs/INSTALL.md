@@ -1,16 +1,13 @@
-# Installation and setup
+Installation and setup
+This guide walks you through getting LogLens onto your computer, running it for the first time, and fixing the problems people usually run into. It assumes you're okay with a terminal and have seen a CSV file before. If you just want to know what LogLens is, start with the README.
 
-This guide walks you through getting LogLens onto your computer, running it for the first time, and fixing the problems people usually run into. It assumes you're okay with a terminal and have seen a CSV file before. If you just want to know what LogLens is, start with the [README](../README.md).
-
-## 1. Before you start
-
+1. Before you start
 You only need two things:
 
-- **Python 3.10 or newer.** To check what you have, run:
+Python 3.10 or newer. To check what you have, run:
 
-  ```bash
-  python --version
-
+bash
+python --version
 Some computers call it something else. If python doesn't work, try:
 
 bash
@@ -93,3 +90,4 @@ the full error message;
 a small, cleaned-up example of your CSV, if the problem is about the input.
 
 Please don't attach your full original log file or anything private or sensitive. A short description plus a sanitized, minimal example is enough for someone to help you.
+
